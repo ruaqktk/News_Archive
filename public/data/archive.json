@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Seoul",
-  "updatedAt": "2026-12-10T09:14:36+09:00",
+  "updatedAt": "2026-12-11T09:12:21+09:00",
   "publishers": [
     {
       "id": "chosun",
@@ -78,42 +78,581 @@
   ],
   "runs": [
     {
-      "date": "2026-12-10",
-      "generatedAt": "2026-12-10T09:14:13+09:00",
-      "windowStart": "2026-12-10T00:00:00+09:00",
-      "windowEnd": "2026-12-10T09:10:56+09:00",
+      "date": "2026-12-11",
+      "generatedAt": "2026-12-11T09:11:51+09:00",
+      "windowStart": "2026-12-11T00:00:00+09:00",
+      "windowEnd": "2026-12-11T09:08:29+09:00",
       "collectionMode": "naver_newspaper",
       "status": "complete",
-      "note": "네이버 신문보기 2026-12-10자 지면 전체(1181건)를 GitHub Actions가 수집하고, Claude가 단독·기획 선별과 요약을 작성했습니다.",
+      "note": "네이버 신문보기 2026-12-11자 지면 전체(1136건)를 GitHub Actions가 수집하고, Claude가 단독·기획 선별과 요약을 작성했습니다.",
       "coverage": [
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 86건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
-          "articleCount": 2
+          "note": "지면 기사 81건 수집, 후보 0건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "articleCount": 0
         },
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 83건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 76건 수집, 후보 0건 기사 페이지 확인. 단독·기획 0건 선정.",
           "articleCount": 0
         },
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 121건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
+          "note": "지면 기사 139건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 61건 수집, 후보 3건 기사 페이지 확인. 단독·기획 2건 선정.",
+          "note": "지면 기사 56건 수집, 후보 0건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "articleCount": 0
+        },
+        {
+          "publisherId": "hankookilbo",
+          "status": "checked",
+          "note": "지면 기사 68건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "articleCount": 0
+        },
+        {
+          "publisherId": "khan",
+          "status": "checked",
+          "note": "지면 기사 82건 수집, 후보 0건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "articleCount": 0
+        },
+        {
+          "publisherId": "kmib",
+          "status": "checked",
+          "note": "지면 기사 99건 수집, 후보 0건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "articleCount": 0
+        },
+        {
+          "publisherId": "segye",
+          "status": "checked",
+          "note": "지면 기사 98건 수집, 후보 20건 기사 페이지 확인. 단독·기획 4건 선정.",
+          "articleCount": 4
+        },
+        {
+          "publisherId": "seoul",
+          "status": "checked",
+          "note": "지면 기사 92건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "articleCount": 1
+        },
+        {
+          "publisherId": "sedaily",
+          "status": "checked",
+          "note": "지면 기사 96건 수집, 후보 7건 기사 페이지 확인. 단독·기획 4건 선정.",
+          "articleCount": 4
+        },
+        {
+          "publisherId": "mk",
+          "status": "checked",
+          "note": "지면 기사 125건 수집, 후보 0건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "articleCount": 0
+        },
+        {
+          "publisherId": "hankyung",
+          "status": "checked",
+          "note": "지면 기사 124건 수집, 후보 4건 기사 페이지 확인. 단독·기획 3건 선정.",
+          "articleCount": 3
+        }
+      ],
+      "articles": [
+        {
+          "id": "donga-020-0003768933",
+          "publisherId": "donga",
+          "type": "exclusive",
+          "section": "경제",
+          "title": "[단독]인터넷 노출 제어 시스템 6500개… ‘해킹 먹잇감’ 우려",
+          "url": "https://www.donga.com/news/Economy/article/all/20261210/135179665/2",
+          "naverUrl": "https://n.news.naver.com/article/newspaper/020/0003768933?date=20261211",
+          "naverUrlSource": "naver_newspaper_page",
+          "page": "B1",
+          "publishedAt": "2026-12-11T00:33:06+09:00",
+          "newspaperDate": "2026-12-11",
+          "newspaperEvidence": "네이버 신문보기 2026-12-11 B1면 목록",
+          "collectedAt": "2026-12-11T09:08:29+09:00",
+          "summary": "국내 공장·발전소 제어용 서버와 통신장비 6500여 개가 인터넷에 그대로 드러나 있어 미국 다음으로 많고, 이 중 절반가량에서 실제 공격에 쓰인 취약점 흔적이 확인됐다.",
+          "summaryBasis": "full_text",
+          "classificationEvidence": "제목의 [단독] 표기",
+          "detail": {
+            "background": "공장 설비를 감시·조작하는 산업제어시스템은 원래 외부망과 떨어져 운영하는 것이 원칙이지만, 원격 유지보수와 스마트공장 확산으로 인터넷 연결이 늘었다. 최근 LG에너지솔루션이 사이버 공격으로 공장 15곳을 멈추는 등 제조 현장을 노린 해킹이 현실화했다.",
+            "points": [
+              "미국 보안기업 센시스 집계로 이달 9일 현재 국내에서 외부 인터넷에 응답하는 산업설비 제어·관리 시스템은 6587개였다.",
+              "미국(2만4000여 개)에 이어 세계 두 번째 규모로, 중국·독일의 두 배, 일본의 2.5배 수준이며 전 세계 노출분의 약 8%를 차지한다.",
+              "국내 노출 시스템 3344개(50.8%)에서 미국 정부가 실제 악용을 확인한 취약점 신호가 잡혔고, 별도 정보까지 더하면 비율이 58.9%로 오른다.",
+              "노출 장비 대부분은 공장과 인터넷을 잇는 서버·통신장비여서, 그 소프트웨어 허점이 내부망 침투 통로가 될 수 있다."
+            ],
+            "significance": "제조업 비중이 큰 한국은 설비 제어망이 뚫리면 생산 중단이나 오작동으로 피해가 커질 수 있다. 전문가들은 기업이 연결된 장비조차 파악하지 못하는 경우가 많다며 정기적인 보안 점검 체계를 요구하고 있다.",
+            "terms": [
+              {
+                "term": "산업제어시스템(ICS)",
+                "description": "공장·발전소 등에서 기계와 설비를 감시하고 제어하는 장치와 이를 운영하는 서버·통신망 전체"
+              }
+            ]
+          }
+        },
+        {
+          "id": "donga-020-0003768918",
+          "publisherId": "donga",
+          "type": "exclusive",
+          "section": "경제",
+          "title": "[단독]상의, ‘리스크 관리’ ‘인공지능 전환’ 두 축으로 조직 쇄신",
+          "url": "https://www.donga.com/news/Economy/article/all/20261210/135179770/2",
+          "naverUrl": "https://n.news.naver.com/article/newspaper/020/0003768918?date=20261211",
+          "naverUrlSource": "naver_newspaper_page",
+          "page": "B3",
+          "publishedAt": "2026-12-11T00:32:28+09:00",
+          "newspaperDate": "2026-12-11",
+          "newspaperEvidence": "네이버 신문보기 2026-12-11 B3면 목록",
+          "collectedAt": "2026-12-11T09:08:29+09:00",
+          "summary": "대한상공회의소가 최고리스크책임자를 두고 매주 위험 점검 회의를 열기 시작했으며, 상근부회장이 이끄는 AI 전환 TF를 꾸려 전국 지역상의의 AI 활용도 돕기로 했다.",
+          "summaryBasis": "full_text",
+          "classificationEvidence": "제목의 [단독] 표기",
+          "detail": {
+            "background": "대한상의는 최근 상속세 관련 보도자료로 논란을 겪었다. 경제단체들은 대외 발표의 신뢰성 관리와 함께 업무 전반의 인공지능 도입을 과제로 안고 있다.",
+            "points": [
+              "김의구 경영기획본부장이 최고리스크책임자(CRO)로 선임돼 매주 회의에서 행사·보도자료·보고서 등의 위험 요인을 사전에 검토한다.",
+              "문제가 생기면 개인이 아니라 회의체가 책임지는 구조로, 직원들이 위축되지 않도록 하겠다는 취지다.",
+              "각 본부에서 대리·과장급 약 10명을 뽑아 AX 태스크포스를 만들었고, 9월 취임한 김정일 상근부회장이 최고AI책임자를 맡아 직접 회의를 이끈다.",
+              "IT 부서뿐 아니라 현업 담당자도 참여해 AI 적용 과제를 찾고, 지역상의의 AI 활용까지 지원할 계획이다."
+            ],
+            "significance": "보도자료 논란 이후 내부 검증 절차를 제도화한 조치로 읽힌다. 경제단체가 조직 차원의 AI 전환을 공식 추진하는 사례라는 점에서 다른 단체로 확산될지 주목된다.",
+            "terms": [
+              {
+                "term": "AX",
+                "description": "AI Transformation의 줄임말로, 업무 방식과 조직을 인공지능 중심으로 바꾸는 일"
+              }
+            ]
+          }
+        },
+        {
+          "id": "segye-022-0004182280",
+          "publisherId": "segye",
+          "type": "exclusive",
+          "section": "사회",
+          "title": "[단독] 훔친 차량 몰고 다닌 간 큰 중학생… 20시간 만에 검거",
+          "url": "https://www.segye.com/newsView/20261210516017?OutUrl=naver",
+          "naverUrl": "https://n.news.naver.com/article/newspaper/022/0004182280?date=20261211",
+          "naverUrlSource": "naver_newspaper_page",
+          "page": "A8",
+          "publishedAt": "2026-12-11T06:03:15+09:00",
+          "newspaperDate": "2026-12-11",
+          "newspaperEvidence": "네이버 신문보기 2026-12-11 A8면 목록",
+          "collectedAt": "2026-12-11T09:08:29+09:00",
+          "summary": "주차된 차를 훔쳐 서울·경기 일대를 무면허로 몰고 다닌 14세 중학생이 20시간여 만에 긴급체포됐다. 경찰의 구속영장 신청은 기각됐다.",
+          "summaryBasis": "full_text",
+          "classificationEvidence": "제목의 [단독] 표기",
+          "detail": {
+            "background": "만 14세 이상 청소년은 촉법소년이 아니어서 형사처벌 대상이 된다. 10대 무면허 운전 사고는 2022년 급증한 뒤 해마다 1000건을 넘고 있어 소년범 대응이 꾸준히 논란이 돼 왔다.",
+            "points": [
+              "A군은 2일 새벽 1시쯤 서울 은평구에서 열쇠가 안에 있던 남의 싼타페를 훔쳐 운전한 혐의(특수절도·무면허운전)를 받는다.",
+              "같은 날 아침 경기 고양의 한 중학교 앞에서 학생들이 차를 몬다는 신고가 들어왔고, 경찰은 서울 경찰서들과 공조해 추적했다.",
+              "차에는 청소년 4명이 타고 있다가 동승자들이 내린 뒤 A군 혼자 운전했으며, 경찰은 그날 밤 10시쯤 집에서 A군을 붙잡았다.",
+              "도로교통공단 통계로 지난해 19세 이하 무면허운전 사고는 1248건으로 전체 무면허 사고의 27.8%였다."
+            ],
+            "significance": "청소년 차량 절도가 대형 인명 피해로 번질 수 있다는 점에서 첫 비행 단계의 교육과 처분을 강화해야 한다는 목소리가 나온다. 동승자 가담 여부와 여죄 수사 결과가 남아 있다.",
+            "terms": [
+              {
+                "term": "촉법소년",
+                "description": "형사처벌 대신 보호처분만 받는 만 10세 이상 14세 미만 소년"
+              }
+            ]
+          }
+        },
+        {
+          "id": "segye-022-0004182189",
+          "publisherId": "segye",
+          "type": "feature",
+          "section": "사회",
+          "title": "살상력 낮추고 제압력 높인 ‘P9’… 사격 초보 기자도 5발 ‘백발백중’ [밀착취재]",
+          "url": "https://www.segye.com/newsView/20261210516009?OutUrl=naver",
+          "naverUrl": "https://n.news.naver.com/article/newspaper/022/0004182189?date=20261211",
+          "naverUrlSource": "naver_newspaper_page",
+          "page": "A8",
+          "publishedAt": "2026-12-10T18:58:15+09:00",
+          "newspaperDate": "2026-12-11",
+          "newspaperEvidence": "네이버 신문보기 2026-12-11 A8면 목록",
+          "collectedAt": "2026-12-11T09:08:29+09:00",
+          "summary": "경찰이 내년 도입할 저위험 권총 P9을 기자가 직접 쏴 보니 반동이 작고 명중이 쉬웠지만, 급소에 맞으면 크게 다칠 수 있고 타이어를 못 뚫는 한계도 드러났다.",
+          "summaryBasis": "full_text",
+          "classificationEvidence": "연재 등록부: [밀착취재] 세계일보 현장 동행 르포(본문 확인)",
+          "detail": {
+            "background": "경찰은 두꺼운 옷을 입은 상대에게 테이저건이 잘 듣지 않는다는 지적에 따라, 실탄 권총과 테이저건 사이를 메울 국산 저위험 권총 도입을 추진해 왔다. 위험하지 않다는 오해를 피하려 이름을 P9으로 정했다.",
+            "points": [
+              "기자단이 9일 동대문경찰서 사격장에서 비교한 결과 기존 38권총은 5발 중 1발만 과녁에 맞았지만 레이저 조준기가 달린 P9은 5발 모두 맞았다.",
+              "방한복을 두른 젤라틴에 10m 거리에서 쏘자 탄이 약 3㎝ 박혀, 관통하지는 않지만 강한 통증을 줄 수준이었다.",
+              "의료계는 머리·복부 등에 맞으면 중상을 입을 수 있다고 경고했고, 현장에서는 오남용과 무기 선택 혼란, 차량 타이어를 못 뚫는 점이 우려로 꼽혔다.",
+              "경찰은 연말까지 현장 경찰 1만5000여 명에게 훈련 사격을 시키고 내년 하반기 시범운영에 들어간다."
+            ],
+            "significance": "물리력 사용 단계에 새 무기가 추가되면서 사용 기준을 어떻게 정하느냐가 관건이 됐다. 테이저건 대신 쉽게 꺼내 쓰는 관행이 생기면 부상 사고가 늘 수 있다는 지적이 나온다.",
+            "terms": []
+          }
+        },
+        {
+          "id": "segye-022-0004182162",
+          "publisherId": "segye",
+          "type": "exclusive",
+          "section": "사회",
+          "title": "[단독] 제 식구 시험 부정행위 눈감은 한국지능정보사회진흥원",
+          "url": "https://www.segye.com/newsView/20261210515772?OutUrl=naver",
+          "naverUrl": "https://n.news.naver.com/article/newspaper/022/0004182162?date=20261211",
+          "naverUrlSource": "naver_newspaper_page",
+          "page": "A9",
+          "publishedAt": "2026-12-10T17:51:07+09:00",
+          "newspaperDate": "2026-12-11",
+          "newspaperEvidence": "네이버 신문보기 2026-12-11 A9면 목록",
+          "collectedAt": "2026-12-11T09:08:29+09:00",
+          "summary": "한국지능정보사회진흥원 직원 2명이 자기 기관이 주관하는 자격시험에서 부정행위로 실격됐는데도 3년 응시 제한을 적용받지 않고 1년 만에 다시 응시해 합격한 사실이 드러났다.",
+          "summaryBasis": "full_text",
+          "classificationEvidence": "제목의 [단독] 표기",
+          "detail": {
+            "background": "NIA는 과학기술정보통신부 산하 공공기관으로, 스마트폰·인터넷 과의존 상담 인력을 기르기 위한 민간자격 인터넷중독전문상담사를 2015년부터 운영해 왔다. 코로나19 시기 이 시험은 원격 감독 방식의 온라인 시험으로 치러졌다.",
+            "points": [
+              "두 직원은 2020년 9월 온라인 필기시험을 한 장소에 모여 치르다 적발돼 사흘 뒤 실격 처분을 받았다.",
+              "시험 규정상 부정행위자는 3년간 응시할 수 없지만, 이들은 이듬해 다시 시험을 봐 최종 합격했다.",
+              "자격검정위원회는 불합격만 의결하고 온라인 시험에 응시 제한을 두는 것은 불합리하다는 의견을 붙여 별도 제재 없이 사안을 닫았다.",
+              "두 사람은 이후 6년째 보수교육을 이수하며 자격을 유지하고 있고, NIA는 재발 방지를 약속하는 데 그쳤다."
+            ],
+            "significance": "시험의 공정성을 책임져야 할 주관 기관이 내부 직원에게 자체 규정을 적용하지 않았다는 점에서 내부통제 부실 논란이 커질 수 있다. 시민단체는 자격 박탈과 책임자 문책을 요구하고 있다.",
+            "terms": []
+          }
+        },
+        {
+          "id": "segye-022-0004182283",
+          "publisherId": "segye",
+          "type": "feature",
+          "section": "경제",
+          "title": "항공기 운항 넘어 개발·제작·정비까지… ‘신성장 엔진’ 장착 [밀착취재]",
+          "url": "https://www.segye.com/newsView/20261210515984?OutUrl=naver",
+          "naverUrl": "https://n.news.naver.com/article/newspaper/022/0004182283?date=20261211",
+          "naverUrlSource": "naver_newspaper_page",
+          "page": "A16",
+          "publishedAt": "2026-12-11T06:03:21+09:00",
+          "newspaperDate": "2026-12-11",
+          "newspaperEvidence": "네이버 신문보기 2026-12-11 A16면 목록",
+          "collectedAt": "2026-12-11T09:08:29+09:00",
+          "summary": "아시아나항공과의 통합 출범을 일주일 앞둔 대한항공이 기내 간담회와 부산 테크센터 공개로 정비·항공기 제작·무인기까지 아우르는 사업 구상을 내보였다.",
+          "summaryBasis": "full_text",
+          "classificationEvidence": "연재 등록부: [밀착취재] 세계일보 현장 동행 르포(본문 확인)",
+          "detail": {
+            "background": "대한항공은 6년여에 걸친 해외 경쟁당국 승인 끝에 이달 17일 아시아나항공과 통합 항공사로 출범한다. 통합 이후 국내 항공시장 독과점과 운임 인상 우려가 꾸준히 제기돼 왔다.",
+            "points": [
+              "조원태 회장은 김포에서 김해로 가는 기내 간담회에서 유럽 당국 승인 과정을 가장 큰 고비로 꼽고, 운임 인상·독점 우려에는 고의는 없을 것이라며 선을 그었다.",
+              "통합 효과로 양사 노선의 겹치는 출발 시간을 조정해 선택지를 넓히고 미주·동남아 노선을 늘리겠다고 밝혔다.",
+              "에어서울·에어부산과 합쳐지는 통합 진에어는 내년 3월 출범해 소형기·단거리 위주로 운영된다.",
+              "1977년 세워진 항공우주사업본부는 5년 연속 적자 뒤 지난해 흑자로 돌아섰고 올해 매출 1조원 돌파를 앞두고 있으며, 부산 테크센터에서 정찰 무인기 제작과 미군 F-16 정비 등을 하고 있다."
+            ],
+            "significance": "통합 항공사가 운항 외에 정비·방산을 새 성장축으로 내세운 셈이다. 다만 시장 지배력이 커진 만큼 실제 운임과 소비자 혜택이 어떻게 달라지는지가 계속 검증 대상이 된다.",
+            "terms": [
+              {
+                "term": "MRO",
+                "description": "항공기 유지·보수·정비(Maintenance, Repair and Overhaul)를 이르는 말"
+              }
+            ]
+          }
+        },
+        {
+          "id": "seoul-081-0003707980",
+          "publisherId": "seoul",
+          "type": "exclusive",
+          "section": "IT·과학",
+          "title": "[단독] 바이오센서로 극미량 펜타닐도 잡는다",
+          "url": "https://www.seoul.co.kr/news/peoples/2026/12/11/20261211023006?wlog_tag3=naver",
+          "naverUrl": "https://n.news.naver.com/article/newspaper/081/0003707980?date=20261211",
+          "naverUrlSource": "naver_newspaper_page",
+          "page": "23",
+          "publishedAt": "2026-12-11T05:04:30+09:00",
+          "newspaperDate": "2026-12-11",
+          "newspaperEvidence": "네이버 신문보기 2026-12-11 23면 목록",
+          "collectedAt": "2026-12-11T09:08:29+09:00",
+          "summary": "고려대·한양대 에리카·KIST 공동 연구팀이 1아토몰 수준의 극미량 펜타닐을 빠르게 골라내는 나노바이오센서를 개발해 마약 수사 현장의 1차 선별에 쓰일 길이 열렸다.",
+          "summaryBasis": "full_text",
+          "classificationEvidence": "제목의 [단독] 표기",
+          "detail": {
+            "background": "펜타닐은 극소량으로도 치명적인 합성 마약으로, 수사 현장에서 빠르고 정확하게 성분을 가려내는 기술이 필요하다는 요구가 커져 왔다.",
+            "points": [
+              "박희호 고려대 교수, 이승환 한양대 에리카 교수, 성창민 KIST 박사 연구팀의 성과가 이달 1일 국제학술지 케미컬 엔지니어링 저널에 실렸다.",
+              "센서는 1아토몰 농도의 펜타닐까지 실시간으로 잡아낸다. 물 1ℓ 기준으로 물 분자 약 5550경 개당 펜타닐 분자 1개꼴인 농도다.",
+              "헤로인 같은 다른 마약이나 진통제·카페인에는 반응하지 않고 펜타닐만 구별해 낸다.",
+              "결과가 빨리 나와 상용화되면 수사 현장의 신속 선별 장비로 활용할 수 있다."
+            ],
+            "significance": "실험실 분석에 기대던 마약 검출을 현장에서 바로 할 수 있게 될 가능성을 보여준다. 다만 실제 수사 장비로 쓰이려면 상용화와 현장 검증이 남아 있다.",
+            "terms": [
+              {
+                "term": "아토몰",
+                "description": "10의 18제곱분의 1몰에 해당하는 극미량 농도 단위"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sedaily-011-0004691589",
+          "publisherId": "sedaily",
+          "type": "exclusive",
+          "section": "경제",
+          "title": "[단독] AI 날개 단 젠틀몬스터, 美 소호에 세계 최대 단독매장",
+          "url": "https://www.sedaily.com/article/20125266?ref=naver",
+          "naverUrl": "https://n.news.naver.com/article/newspaper/011/0004691589?date=20261211",
+          "naverUrlSource": "naver_newspaper_page",
+          "page": "1",
+          "publishedAt": "2026-12-10T16:46:06+09:00",
+          "newspaperDate": "2026-12-11",
+          "newspaperEvidence": "네이버 신문보기 2026-12-11 1면 목록",
+          "collectedAt": "2026-12-11T09:08:29+09:00",
+          "summary": "젠틀몬스터가 미국 뉴욕 소호의 퍽 빌딩에 약 800평 규모 매장을 열기로 하고 10년 이상 임대계약을 맺었다. 기존 뉴욕 플래그십의 5배로 단독 매장 중 세계 최대다.",
+          "summaryBasis": "full_text",
+          "classificationEvidence": "제목의 [단독] 표기",
+          "detail": {
+            "background": "젠틀몬스터는 2016년 뉴욕 소호에 첫 해외 플래그십을 낸 뒤 런던·밀라노·파리 등으로 매장을 넓혀 온 국내 아이웨어 브랜드다. 최근 글로벌 빅테크와 손잡고 AI 안경 시장에도 뛰어들었다.",
+            "points": [
+              "계약한 공간은 맨해튼 라피엣 스트리트의 퍽 빌딩 지상 1층과 지하 1·2층, 약 2650㎡다.",
+              "탬버린즈·누데이크 등을 함께 둔 복합매장을 빼면 젠틀몬스터 단독 매장으로는 가장 크다.",
+              "회사는 이날 구글·삼성전자와 함께 만든 AI 안경을 한국과 미국에 내놓고 해외 공략을 서두를 계획이다."
+            ],
+            "significance": "AI 안경 출시와 맞물려 미국 시장을 핵심 거점으로 키우겠다는 의지로 읽힌다. 대형 매장이 신제품 체험 공간 역할을 하며 실제 판매로 이어질지가 관건이다.",
+            "terms": []
+          }
+        },
+        {
+          "id": "sedaily-011-0004691635",
+          "publisherId": "sedaily",
+          "type": "exclusive",
+          "section": "경제",
+          "title": "[단독]‘日 독점’ 반도체 유리병…SK하이닉스가 국산화",
+          "url": "https://www.sedaily.com/article/20125335?ref=naver",
+          "naverUrl": "https://n.news.naver.com/article/newspaper/011/0004691635?date=20261211",
+          "naverUrlSource": "naver_newspaper_page",
+          "page": "1",
+          "publishedAt": "2026-12-10T17:48:20+09:00",
+          "newspaperDate": "2026-12-11",
+          "newspaperEvidence": "네이버 신문보기 2026-12-11 1면 목록",
+          "collectedAt": "2026-12-11T09:08:29+09:00",
+          "summary": "일본산에 전적으로 의존해 온 반도체 노광 공정용 특수 유리 용기를 SK하이닉스가 사내벤처 출신 올도완과 국산화해 이르면 내년 1분기 공장에 들인다.",
+          "summaryBasis": "full_text",
+          "classificationEvidence": "제목의 [단독] 표기",
+          "detail": {
+            "background": "노광 공정에 쓰는 시너와 감광액은 아주 작은 불순물에도 웨이퍼 불량이 생겨, 이를 담는 용기도 고순도 소재로 취급된다. 이 유리 용기 시장은 일본 도요글라스가 사실상 독점해 왔다.",
+            "points": [
+              "SK하이닉스는 시너 보관용 ESH 유리 용기를 올도완과 개발해 시작품 성능 시험에 들어갔다.",
+              "앞서 알려진 국산화 품목은 감광액용 용기 하나로 내년 하반기 공급 목표였는데, 시너용이 추가되면서 첫 적용 시점이 반년 가까이 앞당겨졌다.",
+              "일반 유리는 나트륨·칼륨이 녹아 나오거나 미세 조각이 생겨 공정 불량을 부를 수 있어 순도가 수율과 직결된다.",
+              "올도완은 유리병 겉에 강화플라스틱을 덧대 깨져도 화학물질이 새지 않도록 했고, 세미콘 재팬 2026에서 실물을 처음 공개했다."
+            ],
+            "significance": "작은 소모품이라도 한 나라에 의존하면 공급망 위험이 된다는 점에서 소재 다변화의 사례가 된다. SK하이닉스는 구체적인 진행 상황은 공개하지 않아 실제 양산 적용 여부를 지켜봐야 한다.",
+            "terms": [
+              {
+                "term": "ESH 용기",
+                "description": "환경·안전·보건(Environment, Safety, Health) 기준을 충족하도록 만든 반도체 화학물질 보관 용기"
+              },
+              {
+                "term": "노광 공정",
+                "description": "빛을 쬐어 웨이퍼 위에 회로 패턴을 새기는 반도체 핵심 공정"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sedaily-011-0004691597",
+          "publisherId": "sedaily",
+          "type": "exclusive",
+          "section": "경제",
+          "title": "[단독] 한미약품 새 대표에 ‘개발통’ 최인영 유력 [시그널]",
+          "url": "https://www.sedaily.com/article/20125074?ref=naver",
+          "naverUrl": "https://n.news.naver.com/article/newspaper/011/0004691597?date=20261211",
+          "naverUrlSource": "naver_newspaper_page",
+          "page": "19",
+          "publishedAt": "2026-12-10T17:01:07+09:00",
+          "newspaperDate": "2026-12-11",
+          "newspaperEvidence": "네이버 신문보기 2026-12-11 19면 목록",
+          "collectedAt": "2026-12-11T09:08:29+09:00",
+          "summary": "한미약품이 다음 주 이사회에서 새 대표를 뽑을 예정이며, 신약 기술수출을 이끈 R&D 전문가 최인영 부사장이 유력하다. 올해만 대표가 거듭 바뀌는 이례적 상황이다.",
+          "summaryBasis": "full_text",
+          "classificationEvidence": "제목의 [단독] 표기",
+          "detail": {
+            "background": "한미약품은 3년 넘게 오너 일가 간, 그리고 신규 대주주와의 경영권 분쟁을 겪고 있다. 올해 3월 박재현 대표가 물러났고 후임 황상연 대표도 행동주의 펀드의 공세 속에 최근 자진 사임했다.",
+            "points": [
+              "회사는 임시 주총이 필요한 신규 선임 대신 현 사내이사인 임종훈 사장, 최인영 부사장, 김나영 부사장 중 한 명을 대표로 세우는 쪽으로 가닥을 잡았다.",
+              "최 부사장은 장기지속형 플랫폼 랩스커버리를 바탕으로 MSD·일라이 릴리 등과의 기술수출을 이끈 신약 개발 전문가로 평가받는다.",
+              "황 대표는 북경한미 매출채권 회수 문제 등으로 이사회와 견해차를 빚었고, 해임 표결 대신 스스로 사임하는 방식을 택했다.",
+              "내년 3월 정기 주총에서 지주사 한미사이언스 이사회 구성을 두고 다시 표 대결이 벌어질 가능성이 거론된다."
+            ],
+            "significance": "R&D형 대표를 앉혀 신약 개발 회사로서의 이미지를 되찾으려는 포석으로 풀이된다. 그러나 지주사 지배구조 갈등이 해소되지 않으면 경영 안정은 장담하기 어렵다.",
+            "terms": [
+              {
+                "term": "기술수출",
+                "description": "개발 중인 신약 후보물질이나 플랫폼 기술의 권리를 해외 제약사에 넘기고 계약금·로열티를 받는 거래"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sedaily-011-0004691630",
+          "publisherId": "sedaily",
+          "type": "exclusive",
+          "section": "사회",
+          "title": "[단독] 약손명가, 173억 손배소 제기한 가맹점주 측 5명 고소",
+          "url": "https://www.sedaily.com/article/20125330?ref=naver",
+          "naverUrl": "https://n.news.naver.com/article/newspaper/011/0004691630?date=20261211",
+          "naverUrlSource": "naver_newspaper_page",
+          "page": "25",
+          "publishedAt": "2026-12-10T17:47:07+09:00",
+          "newspaperDate": "2026-12-11",
+          "newspaperEvidence": "네이버 신문보기 2026-12-11 25면 목록",
+          "collectedAt": "2026-12-11T09:08:29+09:00",
+          "summary": "피부관리 프랜차이즈 약손명가가 170억원대 손해배상 소송을 낸 가맹점주 측 대표와 변호인 등 5명을 경찰에 고소했고, 상대 측은 무고로 맞고소해 형사 다툼으로 번졌다.",
+          "summaryBasis": "full_text",
+          "classificationEvidence": "제목의 [단독] 표기",
+          "detail": {
+            "background": "올해 초 약손명가 가맹점주 33명이 과도한 수수료와 교육비 부과 등 불공정 계약을 이유로 본사에 약 173억원의 손해배상을 청구하면서 갈등이 본격화했다. 본사는 10월 점주들의 언론 인터뷰를 막아 달라는 가처분도 냈다.",
+            "points": [
+              "본사와 모기업 빛채는 이달 1일 변호사법·부정경쟁방지법 위반, 업무방해 등 혐의로 서울 서초경찰서에 고소장을 냈다.",
+              "피고소인에는 법무법인 해의 정준길 대표변호사와 류여해 고문, 가맹점주협의회 대표 등이 포함됐다.",
+              "본사는 이들이 경쟁 업체 설립에 관여해 소송 중 얻은 영업정보를 쓰려 했고, 수수료 미납을 부추겼다고 주장한다.",
+              "정 변호사는 업체 설립 관여와 영업정보 이용을 부인하며 무고 혐의로 맞고소했고 추가 고소도 예고했다."
+            ],
+            "significance": "가맹본부와 점주 간 민사 분쟁이 형사 고소전으로 확대된 사례다. 수사 결과가 진행 중인 손해배상 소송에도 영향을 줄 수 있다.",
+            "terms": []
+          }
+        },
+        {
+          "id": "hankyung-015-0005364374",
+          "publisherId": "hankyung",
+          "type": "exclusive",
+          "section": "IT·과학",
+          "title": "[단독] 최강 AI 비서 메타 '뮤즈' 상륙…'일하는 AI' 경쟁 격화",
+          "url": "https://www.hankyung.com/article/2026121026951",
+          "naverUrl": "https://n.news.naver.com/article/newspaper/015/0005364374?date=20261211",
+          "naverUrlSource": "naver_newspaper_page",
+          "page": "A2",
+          "publishedAt": "2026-12-10T17:38:15+09:00",
+          "newspaperDate": "2026-12-11",
+          "newspaperEvidence": "네이버 신문보기 2026-12-11 A2면 목록",
+          "collectedAt": "2026-12-11T09:08:29+09:00",
+          "summary": "메타가 개인용 AI 에이전트 뮤즈를 국내에 무료로 내놓으면서 피클·오픈AI 닷츠와 함께 실제 일을 대신하는 AI 경쟁이 본격화했다. 직접 비교에선 뮤즈와 피클이 앞섰다.",
+          "summaryBasis": "full_text",
+          "classificationEvidence": "제목의 [단독] 표기",
+          "detail": {
+            "background": "AI 서비스의 중심이 질문에 답하는 챗봇에서 사용자 대신 예약·구매 등을 처리하는 에이전트로 옮겨가고 있다. 국내에선 10월 출시된 피클이 생활 서비스 연동으로 먼저 자리를 잡았다.",
+            "points": [
+              "뮤즈는 9월 미국 출시 후 캐나다·일본·영국에 이어 10일 한국어 서비스를 시작했고, 인스타그램 저장 게시물이나 DM을 활용해 일정 짜기와 답장 초안을 돕는다.",
+              "네이버쇼핑 최저가 찾기와 캐치테이블 식당 예약에서 뮤즈와 피클은 요청을 정확히 처리했지만 닷츠는 로그인·화면 오류로 실패했다.",
+              "KTX 예매는 코레일 대행이 막힌 피클·닷츠가 해외 여행 플랫폼을 거친 반면 뮤즈는 코레일 홈페이지에서 바로 처리했다.",
+              "벤치마크 OS월드 기준 최고 AI의 과제 성공률은 2024년 10%대에서 올해 6월 85%로 올라 사람 평균(약 72%)을 넘었다."
+            ],
+            "significance": "기존 SNS 이용자 기반을 가진 빅테크가 들어오면서 국내 AI 비서 시장의 판도가 흔들릴 수 있다. 플랫폼별 대행 차단 여부가 서비스 품질을 가르는 변수로 떠올랐다.",
+            "terms": [
+              {
+                "term": "AI 에이전트",
+                "description": "사용자의 요청을 받아 스스로 계획을 세우고 여러 서비스에 접속해 일을 끝까지 처리하는 인공지능"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hankyung-015-0005364418",
+          "publisherId": "hankyung",
+          "type": "exclusive",
+          "section": "경제",
+          "title": "[단독] 현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\"",
+          "url": "https://www.hankyung.com/article/2026121026821",
+          "naverUrl": "https://n.news.naver.com/article/newspaper/015/0005364418?date=20261211",
+          "naverUrlSource": "naver_newspaper_page",
+          "page": "A4",
+          "publishedAt": "2026-12-10T18:06:11+09:00",
+          "newspaperDate": "2026-12-11",
+          "newspaperEvidence": "네이버 신문보기 2026-12-11 A4면 목록",
+          "collectedAt": "2026-12-11T09:08:29+09:00",
+          "summary": "현대차그룹이 미국 공장에 부품을 대는 중소·중견 1차 협력사 200여 곳의 대미 관세 부담을 올해도 보전해 주는 방안을 논의 중이다. 지난해에 이은 두 번째 지원이다.",
+          "summaryBasis": "full_text",
+          "classificationEvidence": "제목의 [단독] 표기",
+          "detail": {
+            "background": "미국은 수입 자동차와 부품에 15% 관세를 매기고 있다. 현대차그룹은 지난해 11월 1차 협력사가 낸 대미 관세를 소급해 전액 지원하겠다고 밝힌 바 있으며, 올해는 중국차 공세와 파업으로 실적이 나빠졌다.",
+            "points": [
+              "대상은 15% 부품 관세를 내고 현대차·기아 미국 공장 세 곳에 납품하는 업체들로, 각 협력사 미국 법인이 구체안을 협의하고 있다.",
+              "지난해 관세를 반영해 올린 부품 매입 단가를 그대로 유지해 비용을 돌려주는 방식이 유력하며, 규모는 올해 수출 실적 집계 뒤 정해진다.",
+              "현대차는 3분기 글로벌 판매가 11.3% 줄어 이익이 1조1000억원 감소했고, 올해 상반기에만 3조원 넘는 관세를 낸 것으로 추산된다.",
+              "올해 1~10월 대미 자동차부품 수출은 월평균 약 5억3700만달러로 작년보다 2.2% 줄어 2년째 감소세다."
+            ],
+            "significance": "대미 부품 수출의 60~70%가 현대차·기아 물량이어서 협력사가 흔들리면 미국 공장 공급망도 위태로워진다는 판단이 깔려 있다. 실적 부담 속 지원 규모가 얼마로 정해질지가 관심사다.",
+            "terms": []
+          }
+        },
+        {
+          "id": "hankyung-015-0005364414",
+          "publisherId": "hankyung",
+          "type": "exclusive",
+          "section": "경제",
+          "title": "[단독] HD현대, 페루에 2조 규모 국산 잠수함 수출 '초읽기'",
+          "url": "https://www.hankyung.com/article/2026121026801",
+          "naverUrl": "https://n.news.naver.com/article/newspaper/015/0005364414?date=20261211",
+          "naverUrlSource": "naver_newspaper_page",
+          "page": "A4",
+          "publishedAt": "2026-12-10T18:04:19+09:00",
+          "newspaperDate": "2026-12-11",
+          "newspaperEvidence": "네이버 신문보기 2026-12-11 A4면 목록",
+          "collectedAt": "2026-12-11T09:08:29+09:00",
+          "summary": "HD현대중공업이 페루에 1500t급 국산 잠수함을 최대 2조원 규모로 수출하는 계약을 앞두고 있다. 양국은 다음 주 리마에서 의향서에 서명할 예정이다.",
+          "summaryBasis": "full_text",
+          "classificationEvidence": "제목의 [단독] 표기",
+          "detail": {
+            "background": "국내 잠수함 건조는 한화오션과 HD현대중공업이 양분해 왔으며, 해군 발주와 수출 실적 모두 한화오션이 앞서 있었다. HD현대중공업은 2024년 페루에 호위함 등 수상함 4척을 수출하며 현지와 관계를 쌓아 왔다.",
+            "points": [
+              "수출 모델은 HD현대중공업의 HDS-1500을 페루 해군 요구에 맞춘 1500t급으로, 척당 8000억~1조원 수준이다.",
+              "초도함과 후속함 2척을 합치면 최대 2조원이며 추가 발주 가능성도 거론된다.",
+              "정부 핵심 인사와 정기선 HD현대 회장, 협력 방산업체 CEO들이 서명식에 함께할 예정이고, 본계약은 내년 1분기로 예상된다.",
+              "국내 협력사 20~30곳이 부품과 기자재를 공급하는 방식으로 동반 진출한다."
+            ],
+            "significance": "성사되면 HD현대중공업의 첫 잠수함 수출로 한화오션과의 해외 수주 경쟁이 본격화한다. 기술이전과 현지 공동 건조 요구를 받아들인 점이 수주 요인으로 꼽혀, 향후 다른 수출 협상의 기준이 될 수 있다.",
+            "terms": [
+              {
+                "term": "의향서(LOI)",
+                "description": "본계약 전에 거래 의사와 주요 조건을 문서로 확인하는 단계의 합의서"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "generatedAt": "2026-12-11T09:12:21+09:00",
+      "windowStart": "2026-12-10T00:00:00+09:00",
+      "windowEnd": "2026-12-11T09:10:16+09:00",
+      "collectionMode": "naver_newspaper",
+      "status": "complete",
+      "note": "네이버 신문보기 2026-12-10자 지면 전체(1182건)를 GitHub Actions가 수집하고, Claude가 단독·기획 선별과 요약을 작성했습니다.",
+      "coverage": [
+        {
+          "publisherId": "chosun",
+          "status": "checked",
+          "note": "지면 기사 86건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "articleCount": 2
+        },
+        {
+          "publisherId": "joongang",
+          "status": "checked",
+          "note": "지면 기사 83건 수집, 후보 0건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "articleCount": 0
+        },
+        {
+          "publisherId": "donga",
+          "status": "checked",
+          "note": "지면 기사 121건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "articleCount": 2
+        },
+        {
+          "publisherId": "hani",
+          "status": "checked",
+          "note": "지면 기사 61건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 79건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
+          "note": "지면 기사 79건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
           "articleCount": 2
         },
         {
@@ -125,37 +664,37 @@
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 94건 수집, 후보 9건 기사 페이지 확인. 단독·기획 8건 선정.",
+          "note": "지면 기사 94건 수집, 후보 8건 기사 페이지 확인. 단독·기획 0건 선정.",
           "articleCount": 8
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 97건 수집, 후보 16건 기사 페이지 확인. 단독·기획 3건 선정.",
+          "note": "지면 기사 98건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 85건 수집, 후보 6건 기사 페이지 확인. 단독·기획 6건 선정.",
+          "note": "지면 기사 85건 수집, 후보 6건 기사 페이지 확인. 단독·기획 0건 선정.",
           "articleCount": 6
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 102건 수집, 후보 7건 기사 페이지 확인. 단독·기획 6건 선정.",
+          "note": "지면 기사 102건 수집, 후보 6건 기사 페이지 확인. 단독·기획 0건 선정.",
           "articleCount": 6
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 154건 수집, 후보 4건 기사 페이지 확인. 단독·기획 2건 선정.",
-          "articleCount": 2
+          "note": "지면 기사 154건 수집, 후보 3건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "articleCount": 3
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 128건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
+          "note": "지면 기사 128건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
           "articleCount": 2
         }
       ],
@@ -1370,6 +1909,40 @@
               {
                 "term": "단종 생보사",
                 "description": "연금·저축성 등 일부 종류의 보험만 팔도록 허가받은 생명보험사."
+              }
+            ]
+          }
+        },
+        {
+          "id": "mk-009-0005775583",
+          "publisherId": "mk",
+          "type": "exclusive",
+          "section": "사회",
+          "title": "[단독] 경쟁사에 100억대 가압류 건 상조회사 … 법원 \"공격수단 악용땐 배상해야\"",
+          "url": "https://www.mk.co.kr/article/12230056",
+          "naverUrl": "https://n.news.naver.com/article/newspaper/009/0005775583?date=20261210",
+          "naverUrlSource": "naver_newspaper_page",
+          "page": "A33",
+          "publishedAt": "2026-12-09T16:41:07+09:00",
+          "newspaperDate": "2026-12-10",
+          "newspaperEvidence": "네이버 신문보기 2026-12-10 A33면 목록",
+          "collectedAt": "2026-12-11T09:10:16+09:00",
+          "summary": "경쟁사 상대 손해배상 채권을 지키려 실제 배상액의 세 배가 넘는 100억원대 가압류를 건 보람상조 측에 대해, 서울고법이 영업 압박 목적이 있었다고 보고 약 2억2000만원 배상을 명했다.",
+          "summaryBasis": "full_text",
+          "classificationEvidence": "제목의 [단독] 표기",
+          "detail": {
+            "background": "가압류는 소송에서 이겨도 돈을 받지 못할 경우에 대비해 상대방 재산을 미리 묶어 두는 절차다. 보람상조 계열 3개사는 경쟁사 더리본의 부당 고객 유치로 피해를 봤다며 소송을 내 약 30억원 배상 판결을 2024년 대법원에서 확정받았다.",
+            "points": [
+              "더리본은 2009~2013년 경쟁사 해약 고객의 기존 납입금만큼 할인해 주는 방식으로 회원을 모았고, 공정위 시정명령은 2019년 소송 끝에 확정됐다.",
+              "보람상조 측은 본안 소송 중 세 차례에 걸쳐 총 104억원대 가압류를 신청했는데, 확정된 배상 원금은 약 30억원이었다.",
+              "서울고법 민사12-2부는 지난달 25일 계열사별 점유율로 금액을 나눈 산정 방식 등을 근거로 채권 확보 외 압박 목적이 있었다고 판단했다.",
+              "다만 9년간 쌓인 지연손해금 약 15억원도 보전 대상으로 인정해, 배상액을 1심 약 4억7000만원에서 절반 이하로 줄였다."
+            ],
+            "significance": "정당한 채권자라도 가압류를 과도하게 걸면 배상 책임을 질 수 있다는 기준을 보여준 판결이다. 기업 간 분쟁에서 가압류 금액을 산정할 때 적정성을 꼼꼼히 따져야 한다는 신호로 읽힌다.",
+            "terms": [
+              {
+                "term": "가압류",
+                "description": "금전 채권을 확보하기 위해 판결 전에 채무자의 재산 처분을 임시로 막아 두는 법원 절차"
               }
             ]
           }
