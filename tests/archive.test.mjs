@@ -147,3 +147,13 @@ test('지면 기사는 온라인 발행일과 지면 날짜가 달라도 허용�
   candidate.articles[0].naverUrl = 'https://n.news.naver.com/mnews/article/023/1234567890';
   assert.throws(() => validateRun(candidate, publishers), /네이버 개별 기사/);
 });
+
+test('전날 보충 병합 뒤 수집 현황의 선정 건수를 실제 기사 수로 고친다', async () => {
+  const { recountCoverageForTest } = await import('../scripts/archive-lib.mjs');
+  const [entry] = recountCoverageForTest(
+    [{ publisherId: 'khan', status: 'checked', note: '지면 기사 82건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.', articleCount: 0 }],
+    [{ publisherId: 'khan' }, { publisherId: 'khan' }, { publisherId: 'khan' }, { publisherId: 'khan' }],
+  );
+  assert.equal(entry.articleCount, 4);
+  assert.match(entry.note, /단독·기획 4건 선정\./);
+});

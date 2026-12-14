@@ -187,7 +187,9 @@ export function validateArchive(archive) {
 function recountedCoverage(coverage, articles) {
   return coverage.map((entry) => {
     const articleCount = articles.filter((article) => article.publisherId === entry.publisherId).length;
-    let note = entry.note;
+    // 전날 보충처럼 새 기사만 담은 실행이 병합되면 그 실행의 "N건 선정" 문구가 기존 기사 수를 덮어쓴다.
+    // 합친 뒤의 실제 기사 수로 고쳐 쓴다.
+    let note = entry.note.replace(/단독·기획 \d+건 선정\./, `단독·기획 ${articleCount}건 선정.`);
     if (['blocked', 'not_checked'].includes(entry.status) && articleCount > 0) {
       const preservation = '이전에 확인해 저장한 기사는 보존했습니다.';
       if (!note.includes(preservation)) note = `${note} ${preservation}`.trim();
@@ -261,3 +263,4 @@ export async function mergeRunFile(archivePath, incomingPath) {
   }
   return { ...result.stats, changed: true };
 }
+export const recountCoverageForTest = recountedCoverage;

@@ -1274,7 +1274,7 @@
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 139건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 139건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
@@ -1304,19 +1304,19 @@
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 112건 수집, 후보 6건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 112건 수집, 후보 6건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 92건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 92건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 97건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 97건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
@@ -1328,7 +1328,7 @@
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 124건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 124건 수집, 후보 2건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         }
       ],
@@ -1870,7 +1870,7 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 86건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 86건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
@@ -1882,19 +1882,19 @@
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 121건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 121건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 61건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 61건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 79건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 79건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
@@ -1906,37 +1906,37 @@
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 94건 수집, 후보 8건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 94건 수집, 후보 8건 기사 페이지 확인. 단독·기획 8건 선정.",
           "articleCount": 8
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 98건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 98건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 85건 수집, 후보 6건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 85건 수집, 후보 6건 기사 페이지 확인. 단독·기획 6건 선정.",
           "articleCount": 6
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 102건 수집, 후보 6건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 102건 수집, 후보 6건 기사 페이지 확인. 단독·기획 6건 선정.",
           "articleCount": 6
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 154건 수집, 후보 3건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 154건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 128건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 128건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         }
       ],
@@ -3203,73 +3203,73 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 85건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 85건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 77건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 77건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 134건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 134건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 60건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 60건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 76건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 76건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "khan",
           "status": "checked",
-          "note": "지면 기사 82건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 82건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 93건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 93건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 102건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 102건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 94건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 94건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 102건 수집, 후보 5건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 102건 수집, 후보 5건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 128건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 128건 수집, 후보 3건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 123건 수집, 후보 6건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 123건 수집, 후보 6건 기사 페이지 확인. 단독·기획 6건 선정.",
           "articleCount": 6
         }
       ],
@@ -4457,61 +4457,61 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 87건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 87건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 68건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 68건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 120건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 120건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 62건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 62건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 71건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 71건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "khan",
           "status": "checked",
-          "note": "지면 기사 80건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 80건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 99건 수집, 후보 3건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 99건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 115건 수집, 후보 5건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 115건 수집, 후보 5건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 90건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 90건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 91건 수집, 후보 5건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 91건 수집, 후보 5건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
@@ -4523,7 +4523,7 @@
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 143건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 143건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         }
       ],
@@ -5394,73 +5394,73 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 73건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 73건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 90건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 90건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 108건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 108건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 60건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 60건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 71건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 71건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "khan",
           "status": "checked",
-          "note": "지면 기사 77건 수집, 후보 5건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 77건 수집, 후보 5건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 84건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 84건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 88건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 88건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 73건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 73건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 104건 수집, 후보 13건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 104건 수집, 후보 13건 기사 페이지 확인. 단독·기획 13건 선정.",
           "articleCount": 13
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 131건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 131건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 93건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 93건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         }
       ],
@@ -6974,7 +6974,7 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 84건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 84건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
@@ -6986,7 +6986,7 @@
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 95건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 95건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
@@ -6998,25 +6998,25 @@
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 73건 수집, 후보 7건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 73건 수집, 후보 7건 기사 페이지 확인. 단독·기획 7건 선정.",
           "articleCount": 7
         },
         {
           "publisherId": "khan",
           "status": "checked",
-          "note": "지면 기사 99건 수집, 후보 8건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 99건 수집, 후보 8건 기사 페이지 확인. 단독·기획 8건 선정.",
           "articleCount": 8
         },
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 107건 수집, 후보 5건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 107건 수집, 후보 5건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 108건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 108건 수집, 후보 4건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
@@ -7028,13 +7028,13 @@
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 107건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 107건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 120건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 120건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
@@ -8096,61 +8096,61 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 85건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 85건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 73건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 73건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 134건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 134건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 59건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 59건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 78건 수집, 후보 5건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 78건 수집, 후보 5건 기사 페이지 확인. 단독·기획 8건 선정.",
           "articleCount": 8
         },
         {
           "publisherId": "khan",
           "status": "checked",
-          "note": "지면 기사 94건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 94건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 94건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 94건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 94건 수집, 후보 7건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 94건 수집, 후보 7건 기사 페이지 확인. 단독·기획 7건 선정.",
           "articleCount": 7
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 92건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 92건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 96건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 96건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
@@ -8162,7 +8162,7 @@
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 137건 수집, 후보 4건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 137건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         }
       ],
@@ -9277,67 +9277,67 @@
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 72건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 72건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 127건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 127건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 61건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 61건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 79건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 79건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "khan",
           "status": "checked",
-          "note": "지면 기사 89건 수집, 후보 7건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 89건 수집, 후보 7건 기사 페이지 확인. 단독·기획 7건 선정.",
           "articleCount": 7
         },
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 99건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 99건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 105건 수집, 후보 6건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 105건 수집, 후보 6건 기사 페이지 확인. 단독·기획 6건 선정.",
           "articleCount": 6
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 93건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 93건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 101건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 101건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 141건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 141건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 128건 수집, 후보 6건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 128건 수집, 후보 6건 기사 페이지 확인. 단독·기획 6건 선정.",
           "articleCount": 6
         }
       ],
@@ -11233,7 +11233,7 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 74건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 74건 수집, 후보 2건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
@@ -11251,55 +11251,55 @@
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 58건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 58건 수집, 후보 3건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 73건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 73건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "khan",
           "status": "checked",
-          "note": "지면 기사 87건 수집, 후보 3건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 87건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 88건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 88건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 88건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 88건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 80건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 80건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 113건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 113건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 127건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 127건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 148건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 148건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         }
       ],
@@ -11970,7 +11970,7 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 80건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 80건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
@@ -11982,7 +11982,7 @@
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 138건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 138건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
@@ -11994,49 +11994,49 @@
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 73건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 73건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "khan",
           "status": "checked",
-          "note": "지면 기사 94건 수집, 후보 3건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 94건 수집, 후보 3건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 97건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 97건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 112건 수집, 후보 3건 기사 페이지 확인. 단독·기획 2건 선정.",
+          "note": "지면 기사 112건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 98건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 98건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 127건 수집, 후보 6건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 127건 수집, 후보 6건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 125건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 125건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 132건 수집, 후보 5건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 132건 수집, 후보 5건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         }
       ],
@@ -12860,73 +12860,73 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 88건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 88건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 97건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 97건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 145건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 145건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 63건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 63건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 80건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 80건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "khan",
           "status": "checked",
-          "note": "지면 기사 81건 수집, 후보 4건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 81건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 101건 수집, 후보 5건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 101건 수집, 후보 5건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 101건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 101건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 85건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 85건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 121건 수집, 후보 6건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 121건 수집, 후보 6건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 158건 수집, 후보 9건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 158건 수집, 후보 9건 기사 페이지 확인. 단독·기획 9건 선정.",
           "articleCount": 9
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 140건 수집, 후보 9건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 140건 수집, 후보 9건 기사 페이지 확인. 단독·기획 9건 선정.",
           "articleCount": 9
         }
       ],
@@ -18325,7 +18325,7 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 85건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 85건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
@@ -18337,13 +18337,13 @@
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 97건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 97건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 62건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 62건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
@@ -18355,19 +18355,19 @@
         {
           "publisherId": "khan",
           "status": "checked",
-          "note": "지면 기사 106건 수집, 후보 5건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 106건 수집, 후보 5건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 106건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 106건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 115건 수집, 후보 3건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 115건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
@@ -18379,19 +18379,19 @@
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 109건 수집, 후보 8건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 109건 수집, 후보 8건 기사 페이지 확인. 단독·기획 8건 선정.",
           "articleCount": 8
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 130건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 130건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 137건 수집, 후보 3건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 137건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         }
       ],
@@ -19436,31 +19436,31 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 82건 수집, 후보 3건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 82건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 79건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 79건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 125건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 125건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 62건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 62건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 85건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 85건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
@@ -19472,37 +19472,37 @@
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 94건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 94건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 102건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 102건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 95건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 95건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 106건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 106건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 151건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 151건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 144건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 144건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         }
       ],
@@ -20337,31 +20337,31 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 78건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 78건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 80건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 80건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 97건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 97건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 68건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 68건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 80건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 80건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
@@ -20373,37 +20373,37 @@
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 92건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 92건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 102건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 102건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 87건 수집, 후보 5건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 87건 수집, 후보 5건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 110건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 110건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 121건 수집, 후보 5건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 121건 수집, 후보 5건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 119건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 119건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         }
       ],
@@ -21587,19 +21587,19 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 83건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 83건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 72건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 72건 수집, 후보 2건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 133건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 133건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
@@ -21611,7 +21611,7 @@
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 81건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 81건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
@@ -21629,31 +21629,31 @@
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 107건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 107건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 102건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 102건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 105건 수집, 후보 6건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 105건 수집, 후보 6건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 120건 수집, 후보 2건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 120건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 127건 수집, 후보 5건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 127건 수집, 후보 5건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         }
       ],
@@ -22632,7 +22632,7 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 76건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 76건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
@@ -22644,7 +22644,7 @@
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 113건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 113건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
@@ -22656,7 +22656,7 @@
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 74건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 74건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
@@ -22668,31 +22668,31 @@
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 91건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 91건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 92건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 92건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 76건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 76건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 106건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 106건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 110건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 110건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
@@ -23505,7 +23505,7 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 76건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 76건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
@@ -23517,19 +23517,19 @@
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 110건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 110건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 59건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 59건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 75건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 75건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
@@ -23541,37 +23541,37 @@
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 105건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 105건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 106건 수집, 후보 6건 기사 페이지 확인. 단독·기획 2건 선정.",
+          "note": "지면 기사 106건 수집, 후보 6건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 85건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 85건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 110건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 110건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 129건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 129건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 102건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 102건 수집, 후보 4건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         }
       ],
@@ -25793,37 +25793,37 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 84건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 84건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 69건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 69건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 149건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 149건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 60건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 60건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 79건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 79건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "khan",
           "status": "checked",
-          "note": "지면 기사 86건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 86건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
@@ -25835,19 +25835,19 @@
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 105건 수집, 후보 5건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 105건 수집, 후보 5건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 85건 수집, 후보 6건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 85건 수집, 후보 6건 기사 페이지 확인. 단독·기획 6건 선정.",
           "articleCount": 6
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 105건 수집, 후보 10건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 105건 수집, 후보 10건 기사 페이지 확인. 단독·기획 10건 선정.",
           "articleCount": 10
         },
         {
@@ -25859,7 +25859,7 @@
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 120건 수집, 후보 9건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 120건 수집, 후보 9건 기사 페이지 확인. 단독·기획 9건 선정.",
           "articleCount": 9
         }
       ],
@@ -28714,7 +28714,7 @@
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 83건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 83건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
@@ -28726,13 +28726,13 @@
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 55건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 55건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 65건 수집, 후보 8건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 65건 수집, 후보 8건 기사 페이지 확인. 단독·기획 8건 선정.",
           "articleCount": 8
         },
         {
@@ -28744,37 +28744,37 @@
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 91건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 91건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 94건 수집, 후보 5건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 94건 수집, 후보 5건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 74건 수집, 후보 6건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 74건 수집, 후보 6건 기사 페이지 확인. 단독·기획 6건 선정.",
           "articleCount": 6
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 90건 수집, 후보 8건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 90건 수집, 후보 8건 기사 페이지 확인. 단독·기획 8건 선정.",
           "articleCount": 8
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 127건 수집, 후보 6건 기사 페이지 확인. 단독·기획 2건 선정.",
+          "note": "지면 기사 127건 수집, 후보 6건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 86건 수집, 후보 3건 기사 페이지 확인. 단독·기획 2건 선정.",
+          "note": "지면 기사 86건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         }
       ],
@@ -30340,31 +30340,31 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 80건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 80건 수집, 후보 1건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 75건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 75건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 123건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 123건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 57건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 57건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 68건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 68건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
@@ -30376,37 +30376,37 @@
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 104건 수집, 후보 6건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 104건 수집, 후보 6건 기사 페이지 확인. 단독·기획 6건 선정.",
           "articleCount": 6
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 107건 수집, 후보 5건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 107건 수집, 후보 5건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 95건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 95건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 106건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 106건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 118건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 118건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 106건 수집, 후보 6건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 106건 수집, 후보 6건 기사 페이지 확인. 단독·기획 6건 선정.",
           "articleCount": 6
         }
       ],
@@ -31409,19 +31409,19 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 90건 수집, 후보 3건 기사 페이지 확인. 단독·기획 1건 선정.",
+          "note": "지면 기사 90건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 72건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 72건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 121건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 121건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
@@ -31433,7 +31433,7 @@
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 79건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 79건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
@@ -31445,37 +31445,37 @@
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 91건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 91건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 104건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 104건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 84건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 84건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 101건 수집, 후보 6건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 101건 수집, 후보 6건 기사 페이지 확인. 단독·기획 6건 선정.",
           "articleCount": 6
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 119건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 119건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 125건 수집, 후보 5건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 125건 수집, 후보 5건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         }
       ],
@@ -32526,31 +32526,31 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 83건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 83건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 66건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 66건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 124건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 124건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 66건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 66건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 75건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 75건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
@@ -32562,37 +32562,37 @@
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 103건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 103건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 103건 수집, 후보 5건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 103건 수집, 후보 5건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 86건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 86건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 100건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 100건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 153건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 153건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 120건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 120건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         }
       ],
@@ -33687,13 +33687,13 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 80건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 80건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 74건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 74건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
@@ -33705,13 +33705,13 @@
         {
           "publisherId": "hani",
           "status": "checked",
-          "note": "지면 기사 63건 수집, 후보 4건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 63건 수집, 후보 4건 기사 페이지 확인. 단독·기획 4건 선정.",
           "articleCount": 4
         },
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 75건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 75건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
@@ -33723,25 +33723,25 @@
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 93건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 93건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 111건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 111건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 92건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 92건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 103건 수집, 후보 6건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 103건 수집, 후보 6건 기사 페이지 확인. 단독·기획 6건 선정.",
           "articleCount": 6
         },
         {
@@ -33753,7 +33753,7 @@
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 134건 수집, 후보 5건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 134건 수집, 후보 5건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         }
       ],
@@ -34843,19 +34843,19 @@
         {
           "publisherId": "chosun",
           "status": "checked",
-          "note": "지면 기사 76건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 76건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "joongang",
           "status": "checked",
-          "note": "지면 기사 71건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 71건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "donga",
           "status": "checked",
-          "note": "지면 기사 97건 수집, 후보 5건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 97건 수집, 후보 5건 기사 페이지 확인. 단독·기획 5건 선정.",
           "articleCount": 5
         },
         {
@@ -34867,7 +34867,7 @@
         {
           "publisherId": "hankookilbo",
           "status": "checked",
-          "note": "지면 기사 70건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 70건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
@@ -34879,37 +34879,37 @@
         {
           "publisherId": "kmib",
           "status": "checked",
-          "note": "지면 기사 84건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 84건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         },
         {
           "publisherId": "segye",
           "status": "checked",
-          "note": "지면 기사 97건 수집, 후보 7건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 97건 수집, 후보 7건 기사 페이지 확인. 단독·기획 6건 선정.",
           "articleCount": 6
         },
         {
           "publisherId": "seoul",
           "status": "checked",
-          "note": "지면 기사 80건 수집, 후보 1건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 80건 수집, 후보 1건 기사 페이지 확인. 단독·기획 1건 선정.",
           "articleCount": 1
         },
         {
           "publisherId": "sedaily",
           "status": "checked",
-          "note": "지면 기사 106건 수집, 후보 9건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 106건 수집, 후보 9건 기사 페이지 확인. 단독·기획 8건 선정.",
           "articleCount": 8
         },
         {
           "publisherId": "mk",
           "status": "checked",
-          "note": "지면 기사 118건 수집, 후보 2건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 118건 수집, 후보 2건 기사 페이지 확인. 단독·기획 2건 선정.",
           "articleCount": 2
         },
         {
           "publisherId": "hankyung",
           "status": "checked",
-          "note": "지면 기사 85건 수집, 후보 3건 기사 페이지 확인. 단독·기획 0건 선정.",
+          "note": "지면 기사 85건 수집, 후보 3건 기사 페이지 확인. 단독·기획 3건 선정.",
           "articleCount": 3
         }
       ],
