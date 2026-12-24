@@ -758,6 +758,14 @@
       "2027 경제정책 방향": {
         "decision": "exclude",
         "note": "정부 2027년 경제정책방향 발표 스트레이트 묶음(사건명 문패, 본문 확인)"
+      },
+      "대학생 총궐기 대회": {
+        "decision": "exclude",
+        "note": "사건 문패(일반 보도 묶음)"
+      },
+      "2차 공공기관 이전": {
+        "decision": "exclude",
+        "note": "사건 문패(정부 발표 보도 묶음)"
       }
     },
     "kmib": {
@@ -908,6 +916,10 @@
       "QnA": {
         "decision": "exclude",
         "note": "정책 시행 문답 정리 코너(본문 확인)"
+      },
+      "포토 카페": {
+        "decision": "exclude",
+        "note": "사진 코너"
       }
     },
     "donga": {
@@ -1356,6 +1368,10 @@
       "현장에서": {
         "decision": "exclude",
         "note": "기자 현장 칼럼 코너"
+      },
+      "2026 인성시민교육대상": {
+        "decision": "exclude",
+        "note": "중앙일보 공동 주최 시상 행사 기사"
       }
     },
     "hankookilbo": {
@@ -1598,6 +1614,18 @@
       "Q&A": {
         "decision": "exclude",
         "note": "현안 문답 정리 코너(본문 확인)"
+      },
+      "독자와 함께 뽑은 2026 올해의 10대 뉴스": {
+        "decision": "feature",
+        "note": "한국일보 자체 독자 투표 연말 기획"
+      },
+      "신춘문예 결산①": {
+        "decision": "feature",
+        "note": "한국일보 신춘문예 결산 연재(심사위원 설문 포함)"
+      },
+      "신춘문예 결산②": {
+        "decision": "feature",
+        "note": "한국일보 신춘문예 결산 연재(심사위원 설문 포함)"
       }
     },
     "khan": {
@@ -1980,6 +2008,10 @@
       "교육의 재발명⑤": {
         "decision": "feature",
         "note": "경향신문 AI 시대 교육 연재(회차 표기, 본문 확인)"
+      },
+      "‘정년 65세 시대’의 과제②": {
+        "decision": "feature",
+        "note": "경향신문 정년연장 점검 연재(회차 표기, 본문 확인)"
       }
     },
     "chosun": {
@@ -2212,6 +2244,14 @@
       "Q&A": {
         "decision": "exclude",
         "note": "현안 문답 정리 코너(본문 확인)"
+      },
+      "한준의 EPL 리포트": {
+        "decision": "exclude",
+        "note": "외부 필자 칼럼"
+      },
+      "편집국에서": {
+        "decision": "exclude",
+        "note": "칼럼"
       }
     },
     "seoul": {
@@ -2812,6 +2852,10 @@
       "Pick코노미": {
         "decision": "exclude",
         "note": "경제 지표 스트레이트 코너(본문 확인)"
+      },
+      "2027 달라지는 소비공식 SHIFT": {
+        "decision": "feature",
+        "note": "서울경제 신년 소비 트렌드 기획 연재"
       }
     },
     "hankyung": {
